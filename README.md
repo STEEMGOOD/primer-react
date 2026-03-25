@@ -1,3 +1,25 @@
+# primer-react
+
+## Instalacion y ejecucion
+
+Requisitos:
+- Node.js 18 o 20
+- npm
+
+Pasos:
+
+```bash
+git clone https://github.com/STEEMGOOD/primer-react.git
+cd primer-react
+npm install
+npm start
+```
+
+La app quedara corriendo en:
+`http://localhost:3000`
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
